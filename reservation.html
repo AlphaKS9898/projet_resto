@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Réservation | NènèResto</title>
+    <link rel="stylesheet" href="reservation.css">
+</head>
+<body>
+
+<!-- ===== HEADER (identique aux autres pages) ===== -->
+<header>
+    <div class="logo-div">
+        <div class="logo">
+            <p>NènèResto<span>.</span></p>
+        </div>
+    </div>
+
+    <ul>
+        <li><a href="index.html">Accueil</a></li>
+        <li><a href="menu.html">Menu</a></li>
+        <li><a href="reservation.html" class="active">Réservation</a></li>
+        <li><a href="contact.html">Contact</a></li>
+    </ul>
+
+    <div class="btn-header">
+        <button class="btn">
+            <span>Réserver</span>
+        </button>
+    </div>
+</header>
+
+<!-- ===== RESERVATION SECTION ===== -->
+<section class="reservation-section">
+
+    <div class="reservation-container">
+
+        <h2>Réserver une table</h2>
+
+        <form class="reservation-form" action="#" method="post" enctype="multipart/form-data">
+
+            <!-- DATE -->
+            <div class="form-group">
+                <label for="date">Date de réservation</label>
+                <input type="date" id="date" name="date" required>
+            </div>
+
+            <!-- HEURE -->
+            <div class="form-group">
+                <label for="heure">Heure</label>
+                <input type="time" id="heure" name="heure" required>
+            </div>
+
+            <!-- NOMBRE DE PERSONNES -->
+            <div class="form-group">
+                <label for="personnes">Nombre de personnes</label>
+                <select id="personnes" name="personnes" required>
+                    <option value="">Sélectionnez</option>
+                    <option value="1">1 personne</option>
+                    <option value="2">2 personnes</option>
+                    <option value="3">3 personnes</option>
+                    <option value="4">4 personnes</option>
+                    <option value="5">5 personnes</option>
+                    <option value="6">6 personnes</option>
+                    <option value="7+">7 personnes ou plus</option>
+                </select>
+            </div>
+
+            <!-- TELEPHONE -->
+            <div class="form-group">
+                <label for="telephone">Numéro de téléphone</label>
+                <input 
+                    type="tel" 
+                    id="telephone" 
+                    name="telephone" 
+                    placeholder="+225 01 23 45 67 89"
+                    required
+                >
+            </div>
+
+            <!-- PIECE D'IDENTITE -->
+            <div class="form-group">
+                <label for="identite">Pièce d’identité</label>
+                <input 
+                    type="file" 
+                    id="identite" 
+                    name="identite"
+                    accept="image/*,application/pdf"
+                    required
+                >
+                <small>Carte nationale, passeport ou permis (image ou PDF)</small>
+            </div>
+
+            <!-- SUBMIT -->
+            <button type="submit">Confirmer la réservation</button>
+
+        </form>
+
+        <p class="reservation-note">
+            Vos informations sont sécurisées et utilisées uniquement pour valider la réservation.
+        </p>
+
+    </div>
+
+</section>
+
+<!-- ===== FOOTER ===== -->
+<footer>
+    <p>© 2025 NènèResto - Abidjan | Tous droits réservés</p>
+    <p>Contact : contact@neneresto.ci | Tél : +225 05 44 54 96 99</p>
+    <p>Designer par Alpha Diallo</p>
+</footer>
+
+</body>
+</html>
